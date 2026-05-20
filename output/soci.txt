@@ -1,0 +1,11 @@
+1;Mario;Rossi;1998;Mensile;6;2026;Crossfit;Pagato
+2;Luca;Bianchi;2001;Annuale;12;2026;Nuoto;In attesa
+3;Giulia;Ferrari;1995;Trimestrale;8;2026;Pilates;Pagato
+4;Anna;Romano;1989;Mensile;5;2026;Sala pesi;Pagato
+5;Davide;Greco;2000;Annuale;11;2027;Crossfit;In attesa
+6;Sara;Conti;1997;Trimestrale;7;2026;Yoga;Pagato
+7;Marco;Esposito;1993;Mensile;5;2026;Nuoto;In attesa
+8;Elena;Ricci;2002;Annuale;3;2027;Pilates;Pagato
+9;Francesco;Lombardi;1990;Trimestrale;6;2026;Sala pesi;Pagato
+10;Chiara;Moretti;1999;Mensile;5;2026;Crossfit;In attesa
+11;Dario;Marcandelli;1980;Trimestrale;6;2026;Yoga;Pagato
